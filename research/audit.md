@@ -1,0 +1,2 @@
+﻿# ARIS experiment audit — local checks
+Verdict WARN. Independent review pending. Main test and exploratory reruns are separate. Three seeds are insufficient for a population-level claim. Ordinal pairing and specimen overlap limit generalization. Paired shift preserves labels. The means in the diagnostic rerun differ slightly from the primary means, so no pooling. Tactile noise nearly eliminates touch-only recognition. Do not equate corruption severity. Code counts parameters but does not measure latency. No external reviewer or venue acceptance is implied.
