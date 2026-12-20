@@ -1,0 +1,20 @@
+{
+  "run_id": "run_20261220_manual_review",
+  "round": 1,
+  "reviewer_route": {
+    "backend": "assistant",
+    "host": "workbuddy",
+    "model": "unspecified-assistant-model",
+    "effort": "n/a",
+    "transport": "n/a"
+  },
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "status": "completed",
+  "rounds_executed": 1,
+  "last_score": 6.5,
+  "last_verdict": "almost",
+  "pending_experiments": [],
+  "timestamp": "2026-12-20T16:20:00+08:00",
+  "notes": "A single real review of the full v4 manuscript was performed on 2026-12-20 by the author's AI assistant. No external reviewer, no separate model family, no second round. This state file is written to keep the review trail honest and is not a claim of venue acceptance."
+}
